@@ -325,7 +325,7 @@ class Share(models.Model, HistoryHandler):
     @cached_property
     def is_gold_coin(self):
         return self.group_id == 56 and int(self.identity['subSector']['cSoSecVal']) == 5699 and self.identity[
-            'cgrValCot'] == 'QS'
+            'cgrValCot'] in {'QS', 'QB'}
 
     def __str__(self):
         return self.ticker
