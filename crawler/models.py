@@ -219,8 +219,8 @@ class Share(models.Model, HistoryHandler):
                 ratio = -0.0023 if count < 0 else 0.00245
         elif self.group_id == 69 or self.bazaar_group == 208:  # Akhza
             ratio = -0.000725 if count < 0 else 0.000725
-        elif self.group_id == 56 and self.ticker.startswith('سکه'):  # gold
-            ratio = -0.00125 if count < 0 else 0.00125
+        elif self.group_id == 56:  # gold
+            ratio = -0.000725526 if count < 0 else 0.000725526
         elif self.group_id == 42 and self.ticker.startswith('زعف'):
             ratio = -0.0024 if count < 0 else 0.0024
         elif self.is_sell_option or self.is_buy_option:  # options
