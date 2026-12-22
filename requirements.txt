@@ -3,11 +3,11 @@ pandas==3.1.1
 django-pandas==0.6.7
 django-cron-django5==0.6.3
 persiantools==6.2.0
-stockstats==0.6.11
+stockstats==0.6.14
 getuseragent==0.0.7
 cachetools==8.0.0
 tenacity==9.2.1
 aiohttp[speedups]==3.14.5
-asgiref==3.13.0
+asgiref==3.14.0
 django-ipware==8.0.0
 orjson==3.13.0
